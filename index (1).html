@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071b16">
+<title>كون بطل حكايتك – Master League 2027</title>
+<style>
+:root{--bg:#071b16;--panel:#102820;--panel2:#17372d;--gold:#e8c66a;--txt:#f5f4e9;--muted:#b8c8bd;--line:#315447}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#194333,var(--bg) 60%);color:var(--txt);font-family:system-ui,Arial,sans-serif}
+header{padding:22px 16px;text-align:center;background:#06130f;border-bottom:1px solid var(--line)}
+h1{font-size:25px;margin:0;color:var(--gold)}header p{margin:7px 0 0;color:var(--muted)}
+main{max-width:850px;margin:auto;padding:15px}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:14px}
+button,select{font:inherit;border:1px solid var(--line);border-radius:12px;padding:11px;background:var(--panel2);color:var(--txt)}
+button{cursor:pointer}button.active,.primary{background:var(--gold);color:#172018;border-color:var(--gold);font-weight:700}
+.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+h2{font-size:20px;margin:0 0 12px;color:var(--gold)}.muted{color:var(--muted)}.big{font-size:28px;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.stat{background:#0a2019;border-radius:12px;padding:12px}
+ul{padding-right:20px;line-height:1.9}.hidden{display:none}.pitch{background:linear-gradient(#24734d,#145238);border:2px solid #8bb89b;border-radius:14px;padding:15px;text-align:center;line-height:2.3}
+.player{display:inline-block;background:#092b20;border:1px solid #a9d4b5;border-radius:9px;padding:3px 9px;margin:3px;font-size:13px}
+label{display:block;margin:10px 0 5px}select{width:100%}
+@media(max-width:520px){.tabs{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}h1{font-size:21px}}
+</style>
+</head>
+<body>
+<header><h1>🏆 كون بطل حكايتك</h1><p>Master League 2027 · لعبة إدارة كرة القدم</p></header>
+<main>
+<div class="tabs">
+<button class="active" data-tab="home">الرئيسية</button><button data-tab="team">الفريق</button><button data-tab="match">المباريات</button><button data-tab="market">الانتقالات</button>
+</div>
+<section id="home" class="page">
+<div class="card"><div class="row"><div><div class="muted">مرحباً أيها المدرب</div><div class="big" id="clubTitle">ريال مدريد</div></div><div class="big">⚽</div></div>
+<label for="club">اختر النادي</label><select id="club"><option>ريال مدريد</option><option>برشلونة</option><option>مانشستر سيتي</option><option>ليفربول</option><option>الأهلي</option><option>الزمالك</option><option>بيراميدز</option></select>
+<label for="league">الدوري</label><select id="league"><option>الدوري الإسباني</option><option>الدوري الإنجليزي</option><option>الدوري الإيطالي</option><option>الدوري الألماني</option><option>الدوري الفرنسي</option><option>الدوري المصري</option></select>
+</div>
+<div class="grid"><div class="stat"><div class="muted">الميزانية</div><b>€ 85 مليون</b></div><div class="stat"><div class="muted">الجولة</div><b id="round">1</b></div><div class="stat"><div class="muted">النقاط</div><b id="points">0</b></div><div class="stat"><div class="muted">الخطة</div><b>4-3-3</b></div></div>
+<div class="card"><h2>الدوريات المتاحة</h2><p>🇪🇸 الإسباني · 🏴 الإنجليزي · 🇮🇹 الإيطالي</p><p>🇩🇪 الألماني · 🇫🇷 الفرنسي · 🇪🇬 المصري</p><p class="muted">نسخة تجريبية محلية — لا تحتاج إلى اتصال بالإنترنت بعد فتحها.</p></div>
+</section>
+<section id="team" class="page hidden"><div class="card"><h2>تشكيلة الفريق · 4-3-3</h2><div class="pitch">الهجوم<br><span class="player">جناح أيسر</span><span class="player">رأس حربة</span><span class="player">جناح أيمن</span><br>الوسط<br><span class="player">وسط</span><span class="player">وسط دفاعي</span><span class="player">وسط</span><br>الدفاع<br><span class="player">ظهير</span><span class="player">قلب دفاع</span><span class="player">قلب دفاع</span><span class="player">ظهير</span><br>🧤 حارس المرمى</div>
+<label for="tactic">أسلوب اللعب</label><select id="tactic"><option>متوازن</option><option>هجومي</option><option>دفاعي</option><option>استحواذ</option><option>هجمات مرتدة</option></select></div></section>
+<section id="match" class="page hidden"><div class="card"><h2>المباراة القادمة</h2><div class="row"><b id="homeClub">ريال مدريد</b><span>ضد</span><b>منافس الدوري</b></div><p class="muted">المباراة بمحاكاة تلقائية — أنت المدير الفني.</p><button class="primary" id="play">ابدأ المباراة</button><div id="result" class="card hidden"></div></div></section>
+<section id="market" class="page hidden"><div class="card"><h2>سوق الانتقالات</h2><p>الميزانية المتاحة: €85 مليون</p><ul><li>مهاجم شاب — €25 مليون</li><li>لاعب وسط — €30 مليون</li><li>مدافع — €18 مليون</li></ul><p class="muted">قائمة تجريبية؛ الصفقات الفعلية ستضاف في تطوير لاحق.</p></div></section>
+</main>
+<script>
+const tabs=[...document.querySelectorAll('[data-tab]')];
+tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.page').forEach(p=>p.classList.toggle('hidden',p.id!==b.dataset.tab));}));
+const club=document.getElementById('club');club.addEventListener('change',()=>{document.getElementById('clubTitle').textContent=club.value;document.getElementById('homeClub').textContent=club.value;});
+let round=1,points=0;
+document.getElementById('play').addEventListener('click',()=>{const a=Math.floor(Math.random()*4),b=Math.floor(Math.random()*4);if(a>b)points+=3;else if(a===b)points++;document.getElementById('points').textContent=points;document.getElementById('round').textContent=++round;const r=document.getElementById('result');r.classList.remove('hidden');r.innerHTML='<h2>انتهت المباراة</h2><div class="big">'+a+' - '+b+'</div><p>نتيجة تجريبية للمحاكاة.</p>';});
+</script>
+</body></html>
